@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="470" viewBox="0 0 880 470" role="img" aria-label="Total period cost per supplier">
+<rect width="880" height="470" fill="#170f03"/>
+<text x="36" y="36" fill="#fff3d6" font-family="system-ui,sans-serif" font-size="21" font-weight="bold">ARA 1249 · Supplier Simulator — total cost per supplier</text>
+<text x="36" y="58" fill="#c8a86a" font-family="system-ui,sans-serif" font-size="13">Fictional demo · 2026-12-17 · 12 months, price shock 5%, inflation 6%/year · wax seal = weighted score</text>
+<g font-family="system-ui,sans-serif">
+<line x1="215.0" y1="70" x2="215.0" y2="424" stroke="#3a2a10" stroke-width="1"/><text x="215.0" y="446" fill="#c8a86a" font-size="12" text-anchor="middle">0.00</text>
+<line x1="351.3" y1="70" x2="351.3" y2="424" stroke="#3a2a10" stroke-width="1"/><text x="351.3" y="446" fill="#c8a86a" font-size="12" text-anchor="middle">80399.78</text>
+<line x1="487.5" y1="70" x2="487.5" y2="424" stroke="#3a2a10" stroke-width="1"/><text x="487.5" y="446" fill="#c8a86a" font-size="12" text-anchor="middle">160799.56</text>
+<line x1="623.8" y1="70" x2="623.8" y2="424" stroke="#3a2a10" stroke-width="1"/><text x="623.8" y="446" fill="#c8a86a" font-size="12" text-anchor="middle">241199.34</text>
+<line x1="760.0" y1="70" x2="760.0" y2="424" stroke="#3a2a10" stroke-width="1"/><text x="760.0" y="446" fill="#c8a86a" font-size="12" text-anchor="middle">321599.12</text>
+<text x="201" y="110.8" fill="#fde9c8" font-size="13" text-anchor="end">Copperfield Trading</text>
+<rect x="215" y="89.8" width="284.5" height="34.0" rx="8" fill="#fbbf24"/>
+<circle cx="521.5" cy="106.8" r="15" fill="#7c2d12" stroke="#fbbf24" stroke-width="2"/>
+<text x="521.5" y="110.8" fill="#fff7e0" font-size="10.5" font-weight="bold" text-anchor="middle">77</text>
+<text x="225" y="110.8" fill="#2a1a02" font-size="12.5" font-weight="bold">167893.64</text>
+<text x="201" y="168.5" fill="#fde9c8" font-size="13" text-anchor="end">Amber Parts Co.</text>
+<rect x="215" y="147.5" width="293.3" height="34.0" rx="8" fill="#92600f"/>
+<circle cx="530.3" cy="164.5" r="15" fill="#7c2d12" stroke="#fbbf24" stroke-width="2"/>
+<text x="530.3" y="168.5" fill="#fff7e0" font-size="10.5" font-weight="bold" text-anchor="middle">80</text>
+<text x="225" y="168.5" fill="#2a1a02" font-size="12.5" font-weight="bold">173045.49</text>
+<text x="201" y="226.2" fill="#fde9c8" font-size="13" text-anchor="end">Northgate Industrial</text>
+<rect x="215" y="205.2" width="312.2" height="34.0" rx="8" fill="#92600f"/>
+<circle cx="549.2" cy="222.2" r="15" fill="#7c2d12" stroke="#fbbf24" stroke-width="2"/>
+<text x="549.2" y="226.2" fill="#fff7e0" font-size="10.5" font-weight="bold" text-anchor="middle">85</text>
+<text x="225" y="226.2" fill="#2a1a02" font-size="12.5" font-weight="bold">184248.18</text>
+<text x="201" y="283.8" fill="#fde9c8" font-size="13" text-anchor="end">SwiftBox Logistics</text>
+<rect x="215" y="262.8" width="320.6" height="34.0" rx="8" fill="#f59e0b"/>
+<circle cx="557.6" cy="279.8" r="15" fill="#7c2d12" stroke="#fbbf24" stroke-width="2"/>
+<text x="557.6" y="283.8" fill="#fff7e0" font-size="10.5" font-weight="bold" text-anchor="middle">87</text>
+<text x="225" y="283.8" fill="#2a1a02" font-size="12.5" font-weight="bold">189189.20</text>
+<text x="201" y="341.5" fill="#fde9c8" font-size="13" text-anchor="end">OldMill Components</text>
+<rect x="215" y="320.5" width="396.6" height="34.0" rx="8" fill="#92600f"/>
+<circle cx="633.6" cy="337.5" r="15" fill="#7c2d12" stroke="#fbbf24" stroke-width="2"/>
+<text x="633.6" y="341.5" fill="#fff7e0" font-size="10.5" font-weight="bold" text-anchor="middle">67</text>
+<text x="225" y="341.5" fill="#2a1a02" font-size="12.5" font-weight="bold">234034.55</text>
+<text x="201" y="399.2" fill="#fde9c8" font-size="13" text-anchor="end">BudgetLine Supply</text>
+<rect x="215" y="378.2" width="545.0" height="34.0" rx="8" fill="#92600f"/>
+<circle cx="782.0" cy="395.2" r="15" fill="#7c2d12" stroke="#fbbf24" stroke-width="2"/>
+<text x="782.0" y="399.2" fill="#fff7e0" font-size="10.5" font-weight="bold" text-anchor="middle">50</text>
+<text x="225" y="399.2" fill="#2a1a02" font-size="12.5" font-weight="bold">321599.12</text>
+</g>
+</svg>

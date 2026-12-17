@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-label="ARA 1249 Supplier Simulator logo">
+  <rect width="240" height="240" rx="42" fill="#170f03"/>
+  <rect x="52" y="34" width="118" height="158" rx="8" fill="#2e200a" stroke="#f59e0b" stroke-width="3"/>
+  <rect x="63" y="45" width="96" height="136" rx="5" fill="none" stroke="#92600f" stroke-width="1.6" stroke-dasharray="5 4"/>
+  <line x1="76" y1="72" x2="146" y2="72" stroke="#fbbf24" stroke-width="5" stroke-linecap="round"/>
+  <line x1="76" y1="94" x2="146" y2="94" stroke="#c8a86a" stroke-width="4" stroke-linecap="round"/>
+  <line x1="76" y1="114" x2="128" y2="114" stroke="#c8a86a" stroke-width="4" stroke-linecap="round"/>
+  <line x1="76" y1="134" x2="138" y2="134" stroke="#92600f" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="168" cy="168" r="40" fill="#7c2d12" stroke="#fbbf24" stroke-width="4"/>
+  <circle cx="168" cy="168" r="30" fill="none" stroke="#f59e0b" stroke-width="1.8" stroke-dasharray="4 3"/>
+  <text x="168" y="163" fill="#fff7e0" font-family="Georgia,serif" font-size="15" font-weight="bold" text-anchor="middle">ARA</text>
+  <text x="168" y="185" fill="#fff7e0" font-family="Georgia,serif" font-size="19" font-weight="bold" text-anchor="middle">1249</text>
+</svg>
