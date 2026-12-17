@@ -1,0 +1,15 @@
+{
+  "name": "ara1249-supplier-simulator",
+  "version": "1.0.0",
+  "description": "Supplier Simulator (Simulador de Fornecedores): local contract desk that tests supplier scenarios and costs — effective cost per good unit, period totals with compounded inflation, weighted score, ranking and sensitivity. Trilingual EN/PT/ES, zero dependencies.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "demo": "node src/main.ts demo",
+    "grafico": "node src/main.ts grafico",
+    "serve": "node src/main.ts serve",
+    "test": "node --test tests/*.test.ts"
+  }
+}
